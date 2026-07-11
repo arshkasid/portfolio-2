@@ -1298,7 +1298,7 @@ export default function App() {
         </section>
 
         <section className="recognition section-block" id="recognition" data-guide-key="recognition">
-          <div className="section-heading split-heading">
+          <div className="section-heading recognition-heading">
             <div>
               <div className="section-kicker">
                 <Award size={18} />
@@ -1306,7 +1306,6 @@ export default function App() {
               </div>
               <h2>Signals beyond the resume bullets.</h2>
             </div>
-            <p>Achievements and certifications are separated so education, cloud credentials, and competition results stay easy to scan.</p>
           </div>
           <div className="recognition-grid">
             <div>
